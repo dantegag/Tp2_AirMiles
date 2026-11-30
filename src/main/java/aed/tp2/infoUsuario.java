@@ -28,7 +28,7 @@ public class infoUsuario implements Comparable<infoUsuario>{
     return res;
    }
 
-   public double factorCategoria(){ //Devuelve directamente el factor de categoría del usuario
+   public double factorCategoria(){ 
     double res = 1.0;
     if (this.categoria().equals("Plata")){
         res = 1.5;

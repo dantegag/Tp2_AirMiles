@@ -36,7 +36,7 @@ public class MaxHeap<T extends Comparable<T>>{
         }
         
         public void eliminar(){
-
+            //Requerido por la interfaz, lo dejamos vacio ya que no se usa.
         }
 
     }
